@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 11:25",
+  "updated_at": "2026-12-05 18:58",
   "date": "2026-12-04",
-  "price": 22410,
-  "min": 22390,
-  "max": 22430,
-  "change": -230,
-  "source": "长江有色网",
+  "price": 22400,
+  "min": 22380,
+  "max": 22420,
+  "change": -300,
+  "source": "有色宝长江",
   "history_source": "世铝网·有色宝长江",
   "trend": [
     {
@@ -41,7 +41,7 @@
     {
       "date": "2026-12-04",
       "label": "12-04",
-      "price": 22410
+      "price": 22400
     }
   ],
   "history": [
@@ -203,7 +203,7 @@
     },
     {
       "date": "2026-12-04",
-      "price": 22410
+      "price": 22400
     }
   ],
   "smm": {
@@ -211,11 +211,11 @@
     "sub_name": "长江现货 A00 铝锭",
     "unit": "元/吨",
     "currency": "CNY",
-    "latest": 22410,
-    "min": 22390,
-    "max": 22430,
-    "change": -230,
-    "change_pct": -1.28,
+    "latest": 22400,
+    "min": 22380,
+    "max": 22420,
+    "change": -300,
+    "change_pct": -1.32,
     "source": "有色宝长江 market.cnal.com/changjiang",
     "series": [
       {
@@ -816,7 +816,7 @@
       },
       {
         "date": "2026-12-04",
-        "price": 22410
+        "price": 22400
       }
     ]
   },
@@ -825,11 +825,11 @@
     "sub_name": "LME 铝 3M",
     "unit": "美元/吨",
     "currency": "USD",
-    "latest": 2814.9,
-    "high": 2852,
-    "low": 2814,
-    "change": -26.1,
-    "change_pct": -0.92,
+    "latest": 2856.4,
+    "high": 2859.5,
+    "low": 2798.5,
+    "change": 15.3,
+    "change_pct": 0.54,
     "source": "新浪财经（LME 3M 铝同步行情）",
     "source_note": "LME 官网设有反爬（直连返回 403），曲线取 LME 3M 铝期货日收盘价（新浪财经同步）",
     "series": [
@@ -1431,7 +1431,7 @@
       },
       {
         "date": "2026-12-04",
-        "price": 2815
+        "price": 2854.5
       }
     ]
   }
