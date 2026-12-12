@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 02:28",
+  "updated_at": "2026-12-13 01:06",
   "date": "2026-12-11",
   "price": 20190,
   "min": 20170,
@@ -825,11 +825,11 @@
     "sub_name": "LME 铝 3M",
     "unit": "美元/吨",
     "currency": "USD",
-    "latest": 2755.6,
+    "latest": 2756.9,
     "high": 2769.5,
     "low": 2697.5,
-    "change": -4.4,
-    "change_pct": -0.16,
+    "change": -3.1,
+    "change_pct": -0.11,
     "source": "新浪财经（LME 3M 铝同步行情）",
     "source_note": "LME 官网设有反爬（直连返回 403），曲线取 LME 3M 铝期货日收盘价（新浪财经同步）",
     "series": [
@@ -1431,7 +1431,7 @@
       },
       {
         "date": "2026-12-11",
-        "price": 2747.5
+        "price": 2752
       }
     ]
   }
